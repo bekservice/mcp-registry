@@ -1,0 +1,24 @@
+name: famulor
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: communication
+  tags:
+    - ai
+    - voice
+    - telephony
+    - communication
+    - automation
+    - remote
+about:
+  title: Famulor
+  description: Build and operate AI voice assistants, omnichannel communication history, calls, campaigns, knowledge, messaging, and workspace automations
+  icon: https://raw.githubusercontent.com/bekservice/Famulor-MCP/main/submissions/famulor-logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://app.famulor.io/mcp
+oauth:
+  - provider: famulor
+    secret: famulor.personal_access_token
+    env: FAMULOR_PERSONAL_ACCESS_TOKEN
