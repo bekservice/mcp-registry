@@ -10,15 +10,19 @@ meta:
     - telephony
     - communication
     - automation
+    - whatsapp
     - remote
 about:
   title: Famulor
-  description: Build and operate AI voice assistants, omnichannel communication history, calls, campaigns, knowledge, messaging, and workspace automations
-  icon: https://raw.githubusercontent.com/bekservice/Famulor-MCP/main/submissions/famulor-logo-400.png
+  description: "AgentOS: One AI agent. Every channel. Build, test and operate AI voice and chat assistants with 640+ tools: assistants and flows, inbound/outbound calls and transcripts, campaigns and leads, phone numbers, WhatsApp, email and messaging channels, knowledge bases, bookings and calendars, voices, tools, integrations and workspace analytics."
+  icon: https://raw.githubusercontent.com/Famulor-SI/Famulor-MCP/main/submissions/famulor-logo-400.png
 remote:
   transport_type: streamable-http
   url: https://app.famulor.io/mcp
-oauth:
-  - provider: famulor
-    secret: famulor.personal_access_token
-    env: FAMULOR_PERSONAL_ACCESS_TOKEN
+  headers:
+    Authorization: "Bearer ${FAMULOR_API_KEY}"
+config:
+  secrets:
+    - name: famulor.api_key
+      env: FAMULOR_API_KEY
+      example: <YOUR_FAMULOR_API_KEY>

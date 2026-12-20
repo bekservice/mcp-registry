@@ -1,1 +1,1 @@
-Docs: https://github.com/bekservice/Famulor-MCP#setup
+Docs: https://docs.famulor.io
